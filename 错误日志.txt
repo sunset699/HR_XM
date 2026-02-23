@@ -1,0 +1,482 @@
+错误时间:2025/9/11 17:09:01
+错误内容:列名 '分部' 无效。
+列名 ' AND ThirdKindName LIKE '%营销%' 无效。
+错误时间:2025/9/11 17:09:07
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:09:25
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:12:14
+错误内容:列名 '分部' 无效。
+列名 ' AND ThirdKindName LIKE '%营销%' 无效。
+错误时间:2025/9/11 17:12:27
+错误内容:列名 '分部' 无效。
+列名 ' AND ThirdKindName LIKE '%营销%' 无效。
+错误时间:2025/9/11 17:13:00
+错误内容:缺少对象或列名，或者对象或列名为空。对于 SELECT INTO 语句，请确保每列均具有名称。对于其他语句，请查找空的别名。不允许使用定义为 "" 或 [] 的别名。请将别名更改为有效名称。
+字符串 '' 后的引号不完整。
+“”附近有语法错误。
+错误时间:2025/9/11 17:13:02
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:13:30
+错误内容:列名 '分部' 无效。
+列名 ' AND ThirdKindName LIKE '%营销%' 无效。
+错误时间:2025/9/11 17:20:09
+错误内容:列名 '分部' 无效。
+列名 ' AND ThirdKindName LIKE '%营销%' 无效。
+错误时间:2025/9/11 17:22:28
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:22:42
+错误内容:字符串 '%集团%"' 后的引号不完整。
+“%集团%"”附近有语法错误。
+错误时间:2025/9/11 17:22:58
+错误内容:缺少对象或列名，或者对象或列名为空。对于 SELECT INTO 语句，请确保每列均具有名称。对于其他语句，请查找空的别名。不允许使用定义为 "" 或 [] 的别名。请将别名更改为有效名称。
+字符串 '' 后的引号不完整。
+“”附近有语法错误。
+错误时间:2025/9/11 17:23:54
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:24:07
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:24:12
+错误内容:列名 '分部' 无效。
+列名 ' AND ThirdKindName LIKE '%营销%' 无效。
+错误时间:2025/9/11 17:27:43
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:28:11
+错误内容:字符串 '%集团%"' 后的引号不完整。
+“%集团%"”附近有语法错误。
+错误时间:2025/9/11 17:28:37
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:30:30
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:32:45
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:32:50
+错误内容:列名 '部门' 无效。
+列名 ' AND ThirdKindName LIKE '%小组%' 无效。
+错误时间:2025/9/11 17:36:49
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:39:09
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:39:12
+错误内容:字符串 '%部队%"' 后的引号不完整。
+“%部队%"”附近有语法错误。
+错误时间:2025/9/11 17:39:30
+错误内容:字符串 '%总部%"' 后的引号不完整。
+“%总部%"”附近有语法错误。
+错误时间:2025/9/11 17:41:51
+错误内容:字符串 '%总部%' 后的引号不完整。
+“%总部%”附近有语法错误。
+错误时间:2025/9/11 17:42:22
+错误内容:字符串 '%总部%' 后的引号不完整。
+“%总部%”附近有语法错误。
+错误时间:2025/9/16 11:07:43
+错误内容:列名 'RolesID' 无效。
+列名 'RolesID' 无效。
+错误时间:2025/9/16 11:07:44
+错误内容:列名 'RolesID' 无效。
+列名 'RolesID' 无效。
+错误时间:2025/9/26 11:03:57
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/26 11:04:53
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/26 11:05:05
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/26 11:05:11
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/26 11:05:16
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/26 11:06:04
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/26 11:06:04
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/26 11:06:09
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/26 11:06:21
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/26 15:46:03
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/26 15:46:04
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/26 15:46:05
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/26 15:46:05
+错误内容:列名 'MchId' 无效。
+错误时间:2025/9/26 15:46:06
+错误内容:列名 'MajorKindId' 无效。
+列名 'MajorKindId' 无效。
+列名 'MajorKindName' 无效。
+错误时间:2025/9/26 15:46:07
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/26 15:46:14
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/26 15:46:18
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 9:57:34
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 9:57:35
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 9:57:37
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 9:57:37
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 9:57:37
+错误内容:列名 'MchId' 无效。
+错误时间:2025/9/28 9:57:38
+错误内容:列名 'MajorKindId' 无效。
+列名 'MajorKindId' 无效。
+列名 'MajorKindName' 无效。
+错误时间:2025/9/28 9:57:39
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 9:57:45
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 9:57:53
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 9:57:55
+错误内容:列名 'MajorKindId' 无效。
+列名 'MajorKindId' 无效。
+列名 'MajorKindName' 无效。
+错误时间:2025/9/28 11:45:48
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 11:45:49
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 11:46:00
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 11:46:00
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 11:46:00
+错误内容:列名 'MchId' 无效。
+错误时间:2025/9/28 11:46:01
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 11:46:01
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:13:58
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 14:13:59
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:14:04
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:14:04
+错误内容:列名 'MchId' 无效。
+错误时间:2025/9/28 14:20:46
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:20:47
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:20:48
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:26:46
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:26:47
+错误内容:列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:26:50
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:26:50
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:27:04
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:27:04
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:27:06
+错误内容:列名 'MajorId' 无效。
+列名 'MajorId' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:27:06
+错误内容:列名 'MajorKindId' 无效。
+列名 'MajorKindId' 无效。
+列名 'MajorKindName' 无效。
+错误时间:2025/9/28 14:27:07
+错误内容:列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:27:11
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:27:11
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:27:12
+错误内容:列名 'MajorId' 无效。
+列名 'MajorId' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:27:13
+错误内容:列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:35:47
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:35:47
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:35:47
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 14:35:48
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:35:48
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 14:35:49
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:38:56
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:38:58
+错误内容:列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:39:00
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:39:00
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 14:39:02
+错误内容:列名 'MajorId' 无效。
+列名 'MajorId' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:39:03
+错误内容:列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:39:05
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:39:05
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 14:43:57
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:43:58
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:43:58
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:43:58
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 14:43:59
+错误内容:列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:44:02
+错误内容:列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:44:05
+错误内容:列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:44:07
+错误内容:列名 'MajorKindId' 无效。
+列名 'MajorKindId' 无效。
+列名 'MajorKindName' 无效。
+错误时间:2025/9/28 14:44:09
+错误内容:列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 14:44:11
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:44:11
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 14:44:11
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:44:11
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:44:13
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:44:13
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:44:13
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:44:13
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:44:13
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 14:44:14
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:44:14
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 14:44:14
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 14:44:14
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 14:44:14
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 14:44:17
+错误内容:列名 'MajorId' 无效。
+列名 'MajorId' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 16:27:57
+错误内容:列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindId' 无效。
+列名 'NewMajorKindName' 无效。
+错误时间:2025/9/28 16:27:58
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 16:29:08
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 16:29:08
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 16:29:09
+错误内容:列名 'MchId' 无效。
+列名 'MajorKindName' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 16:29:10
+错误内容:列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindId' 无效。
+列名 'NewFirstKindName' 无效。
+错误时间:2025/9/28 16:29:10
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 16:29:10
+错误内容:列名 'MchId' 无效。
+错误时间:2025/9/28 16:29:12
+错误内容:列名 'MajorId' 无效。
+列名 'MajorId' 无效。
+列名 'MajorName' 无效。
+错误时间:2025/9/28 16:29:12
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
+错误时间:2025/9/28 16:29:12
+错误内容:列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardId' 无效。
+列名 'NewSalaryStandardName' 无效。
